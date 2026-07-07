@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista zadań</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Lista zadań</h1>
+            <p>Prosta i responsywna aplikacja do zarządzania zadaniami do wykonania.</p>
+        </header>
+
+        <div id="msg" class="hidden"></div>
+
+        <form id="f" class="task-form">
+            <div class="form-group">
+                <input id="title" placeholder="Tytuł zadania" required>
+                <input id="desc" placeholder="Opis zadania" required>
+            </div>
+            <div class="form-group-row">
+                <input id="date" type="date" required>
+                <select id="prio">
+                    <option value="Niski">Priorytet: Niski</option>
+                    <option value="Średni">Priorytet: Średni</option>
+                    <option value="Wysoki">Priorytet: Wysoki</option>
+                </select>
+                <select id="status">
+                    <option value="Do wykonania">Status: Do wykonania</option>
+                    <option value="W trakcie">Status: W trakcie</option>
+                    <option value="Gotowe">Status: Gotowe</option>
+                </select>
+            </div>
+            <button type="submit" id="submit-btn">Dodaj zadanie</button>
+        </form>
+
+        <div id="list" class="task-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
